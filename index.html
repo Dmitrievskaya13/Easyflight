@@ -1,0 +1,5739 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Главная — EasyFlight
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- Шапка и меню помогают перейти на другие страницы -->
+  <main>
+   <section aria-label="EasyFlight" class="hero">
+    <img alt="Рисованный терминал аэропорта Симферополь среди облаков" class="airport" src="images/airport.png"/>
+    <header>
+     <nav aria-label="Основное меню">
+      <a href="index.html#offers">
+       Акции
+      </a>
+      <a href="index.html#search">
+       Поиск
+      </a>
+      <a href="booking_management.html">
+       Регистрация на рейс
+      </a>
+      <a href="login.html">
+       Личный кабинет
+      </a>
+     </nav>
+    </header>
+    <div class="hero-inner">
+     <div class="identity">
+      <img alt="" aria-hidden="true" class="paper-plane" src="images/paper-plane.svg"/>
+      <a aria-label="EasyFlight — перейти к поиску" class="logo" href="#search">
+       <img alt="EasyFlight" src="images/logo.png"/>
+      </a>
+      <h1>
+       Города ближе,
+       <br/>
+       чем кажется
+      </h1>
+     </div>
+     <div aria-label="Пассажирский самолёт. Наведите курсор или выделите клавишей Tab для анимации" class="plane-zone" role="img" tabindex="0">
+      <div aria-hidden="true" class="air-streams">
+       <i>
+       </i>
+       <i>
+       </i>
+       <i>
+       </i>
+       <i>
+       </i>
+      </div>
+      <img alt="" class="airplane" src="images/airplane.png"/>
+     </div>
+    </div>
+    <svg aria-hidden="true" class="hero-wave" preserveAspectRatio="none" viewBox="0 0 1440 80">
+     <path d="M0 15Q160 80 340 40T720 35T1080 40T1440 10V80H0Z" fill="#f3f7ff">
+     </path>
+    </svg>
+   </section>
+   <!-- Оба поля города используют один список подсказок -->
+   <form action="search.html" class="box search" id="search">
+    <!-- Общий список городов доступен в обоих направлениях -->
+    <label>
+     Откуда
+     <select required="">
+      <option disabled="" selected="" value="">
+       Выберите город
+      </option>
+      <option>
+       Абакан
+      </option>
+      <option>
+       Архангельск
+      </option>
+      <option>
+       Астрахань
+      </option>
+      <option>
+       Барнаул
+      </option>
+      <option>
+       Владивосток
+      </option>
+      <option>
+       Владикавказ
+      </option>
+      <option>
+       Волгоград
+      </option>
+      <option>
+       Горно-Алтайск
+      </option>
+      <option>
+       Грозный
+      </option>
+      <option>
+       Екатеринбург
+      </option>
+      <option>
+       Иркутск
+      </option>
+      <option>
+       Казань
+      </option>
+      <option>
+       Калининград
+      </option>
+      <option>
+       Красноярск
+      </option>
+      <option>
+       Магадан
+      </option>
+      <option>
+       Махачкала
+      </option>
+      <option>
+       Минеральные Воды
+      </option>
+      <option>
+       Москва
+      </option>
+      <option>
+       Мурманск
+      </option>
+      <option>
+       Нижний Новгород
+      </option>
+      <option>
+       Новосибирск
+      </option>
+      <option>
+       Омск
+      </option>
+      <option>
+       Пермь
+      </option>
+      <option>
+       Петрозаводск
+      </option>
+      <option>
+       Петропавловск-Камчатский
+      </option>
+      <option>
+       Псков
+      </option>
+      <option>
+       Самара
+      </option>
+      <option>
+       Санкт-Петербург
+      </option>
+      <option>
+       Саратов
+      </option>
+      <option>
+       Симферополь
+      </option>
+      <option>
+       Сочи
+      </option>
+      <option>
+       Ставрополь
+      </option>
+      <option>
+       Томск
+      </option>
+      <option>
+       Тюмень
+      </option>
+      <option>
+       Улан-Удэ
+      </option>
+      <option>
+       Уфа
+      </option>
+      <option>
+       Хабаровск
+      </option>
+      <option>
+       Челябинск
+      </option>
+      <option>
+       Южно-Сахалинск
+      </option>
+      <option>
+       Якутск
+      </option>
+     </select>
+    </label>
+    <label>
+     Куда
+     <select required="">
+      <option disabled="" selected="" value="">
+       Выберите город
+      </option>
+      <option>
+       Абакан
+      </option>
+      <option>
+       Архангельск
+      </option>
+      <option>
+       Астрахань
+      </option>
+      <option>
+       Барнаул
+      </option>
+      <option>
+       Владивосток
+      </option>
+      <option>
+       Владикавказ
+      </option>
+      <option>
+       Волгоград
+      </option>
+      <option>
+       Горно-Алтайск
+      </option>
+      <option>
+       Грозный
+      </option>
+      <option>
+       Екатеринбург
+      </option>
+      <option>
+       Иркутск
+      </option>
+      <option>
+       Казань
+      </option>
+      <option>
+       Калининград
+      </option>
+      <option>
+       Красноярск
+      </option>
+      <option>
+       Магадан
+      </option>
+      <option>
+       Махачкала
+      </option>
+      <option>
+       Минеральные Воды
+      </option>
+      <option>
+       Москва
+      </option>
+      <option>
+       Мурманск
+      </option>
+      <option>
+       Нижний Новгород
+      </option>
+      <option>
+       Новосибирск
+      </option>
+      <option>
+       Омск
+      </option>
+      <option>
+       Пермь
+      </option>
+      <option>
+       Петрозаводск
+      </option>
+      <option>
+       Петропавловск-Камчатский
+      </option>
+      <option>
+       Псков
+      </option>
+      <option>
+       Самара
+      </option>
+      <option>
+       Санкт-Петербург
+      </option>
+      <option>
+       Саратов
+      </option>
+      <option>
+       Симферополь
+      </option>
+      <option>
+       Сочи
+      </option>
+      <option>
+       Ставрополь
+      </option>
+      <option>
+       Томск
+      </option>
+      <option>
+       Тюмень
+      </option>
+      <option>
+       Улан-Удэ
+      </option>
+      <option>
+       Уфа
+      </option>
+      <option>
+       Хабаровск
+      </option>
+      <option>
+       Челябинск
+      </option>
+      <option>
+       Южно-Сахалинск
+      </option>
+      <option>
+       Якутск
+      </option>
+     </select>
+    </label>
+    <details class="picker" name="route">
+     <summary>
+      Туда
+      <b>
+       Выберите дату
+      </b>
+     </summary>
+     <div class="calendar">
+      <h4>
+       Декабрь 2026
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:5">
+        <input id="out0-18" name="out" required="" type="radio" value="18.12.2026"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out0-19" name="out" required="" type="radio" value="19.12.2026"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out0-20" name="out" required="" type="radio" value="20.12.2026"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out0-21" name="out" required="" type="radio" value="21.12.2026"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out0-22" name="out" required="" type="radio" value="22.12.2026"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out0-23" name="out" required="" type="radio" value="23.12.2026"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out0-24" name="out" required="" type="radio" value="24.12.2026"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out0-25" name="out" required="" type="radio" value="25.12.2026"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out0-26" name="out" required="" type="radio" value="26.12.2026"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out0-27" name="out" required="" type="radio" value="27.12.2026"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out0-28" name="out" required="" type="radio" value="28.12.2026"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out0-29" name="out" required="" type="radio" value="29.12.2026"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out0-30" name="out" required="" type="radio" value="30.12.2026"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out0-31" name="out" required="" type="radio" value="31.12.2026"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Январь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:5">
+        <input id="out1-1" name="out" required="" type="radio" value="01.01.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out1-2" name="out" required="" type="radio" value="02.01.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out1-3" name="out" required="" type="radio" value="03.01.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out1-4" name="out" required="" type="radio" value="04.01.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out1-5" name="out" required="" type="radio" value="05.01.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out1-6" name="out" required="" type="radio" value="06.01.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out1-7" name="out" required="" type="radio" value="07.01.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out1-8" name="out" required="" type="radio" value="08.01.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out1-9" name="out" required="" type="radio" value="09.01.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out1-10" name="out" required="" type="radio" value="10.01.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out1-11" name="out" required="" type="radio" value="11.01.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out1-12" name="out" required="" type="radio" value="12.01.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out1-13" name="out" required="" type="radio" value="13.01.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out1-14" name="out" required="" type="radio" value="14.01.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out1-15" name="out" required="" type="radio" value="15.01.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out1-16" name="out" required="" type="radio" value="16.01.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out1-17" name="out" required="" type="radio" value="17.01.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out1-18" name="out" required="" type="radio" value="18.01.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out1-19" name="out" required="" type="radio" value="19.01.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out1-20" name="out" required="" type="radio" value="20.01.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out1-21" name="out" required="" type="radio" value="21.01.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out1-22" name="out" required="" type="radio" value="22.01.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out1-23" name="out" required="" type="radio" value="23.01.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out1-24" name="out" required="" type="radio" value="24.01.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out1-25" name="out" required="" type="radio" value="25.01.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out1-26" name="out" required="" type="radio" value="26.01.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out1-27" name="out" required="" type="radio" value="27.01.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out1-28" name="out" required="" type="radio" value="28.01.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out1-29" name="out" required="" type="radio" value="29.01.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out1-30" name="out" required="" type="radio" value="30.01.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out1-31" name="out" required="" type="radio" value="31.01.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Февраль 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:1">
+        <input id="out2-1" name="out" required="" type="radio" value="01.02.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out2-2" name="out" required="" type="radio" value="02.02.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out2-3" name="out" required="" type="radio" value="03.02.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out2-4" name="out" required="" type="radio" value="04.02.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out2-5" name="out" required="" type="radio" value="05.02.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out2-6" name="out" required="" type="radio" value="06.02.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out2-7" name="out" required="" type="radio" value="07.02.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out2-8" name="out" required="" type="radio" value="08.02.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out2-9" name="out" required="" type="radio" value="09.02.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out2-10" name="out" required="" type="radio" value="10.02.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out2-11" name="out" required="" type="radio" value="11.02.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out2-12" name="out" required="" type="radio" value="12.02.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out2-13" name="out" required="" type="radio" value="13.02.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out2-14" name="out" required="" type="radio" value="14.02.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out2-15" name="out" required="" type="radio" value="15.02.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out2-16" name="out" required="" type="radio" value="16.02.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out2-17" name="out" required="" type="radio" value="17.02.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out2-18" name="out" required="" type="radio" value="18.02.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out2-19" name="out" required="" type="radio" value="19.02.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out2-20" name="out" required="" type="radio" value="20.02.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out2-21" name="out" required="" type="radio" value="21.02.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out2-22" name="out" required="" type="radio" value="22.02.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out2-23" name="out" required="" type="radio" value="23.02.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out2-24" name="out" required="" type="radio" value="24.02.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out2-25" name="out" required="" type="radio" value="25.02.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out2-26" name="out" required="" type="radio" value="26.02.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out2-27" name="out" required="" type="radio" value="27.02.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out2-28" name="out" required="" type="radio" value="28.02.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+      </div>
+      <h4>
+       Март 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:1">
+        <input id="out3-1" name="out" required="" type="radio" value="01.03.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out3-2" name="out" required="" type="radio" value="02.03.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out3-3" name="out" required="" type="radio" value="03.03.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out3-4" name="out" required="" type="radio" value="04.03.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out3-5" name="out" required="" type="radio" value="05.03.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out3-6" name="out" required="" type="radio" value="06.03.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out3-7" name="out" required="" type="radio" value="07.03.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out3-8" name="out" required="" type="radio" value="08.03.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out3-9" name="out" required="" type="radio" value="09.03.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out3-10" name="out" required="" type="radio" value="10.03.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out3-11" name="out" required="" type="radio" value="11.03.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out3-12" name="out" required="" type="radio" value="12.03.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out3-13" name="out" required="" type="radio" value="13.03.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out3-14" name="out" required="" type="radio" value="14.03.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out3-15" name="out" required="" type="radio" value="15.03.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out3-16" name="out" required="" type="radio" value="16.03.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out3-17" name="out" required="" type="radio" value="17.03.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out3-18" name="out" required="" type="radio" value="18.03.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out3-19" name="out" required="" type="radio" value="19.03.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out3-20" name="out" required="" type="radio" value="20.03.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out3-21" name="out" required="" type="radio" value="21.03.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out3-22" name="out" required="" type="radio" value="22.03.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out3-23" name="out" required="" type="radio" value="23.03.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out3-24" name="out" required="" type="radio" value="24.03.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out3-25" name="out" required="" type="radio" value="25.03.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out3-26" name="out" required="" type="radio" value="26.03.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out3-27" name="out" required="" type="radio" value="27.03.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out3-28" name="out" required="" type="radio" value="28.03.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out3-29" name="out" required="" type="radio" value="29.03.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out3-30" name="out" required="" type="radio" value="30.03.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out3-31" name="out" required="" type="radio" value="31.03.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Апрель 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:4">
+        <input id="out4-1" name="out" required="" type="radio" value="01.04.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out4-2" name="out" required="" type="radio" value="02.04.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out4-3" name="out" required="" type="radio" value="03.04.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out4-4" name="out" required="" type="radio" value="04.04.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out4-5" name="out" required="" type="radio" value="05.04.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out4-6" name="out" required="" type="radio" value="06.04.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out4-7" name="out" required="" type="radio" value="07.04.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out4-8" name="out" required="" type="radio" value="08.04.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out4-9" name="out" required="" type="radio" value="09.04.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out4-10" name="out" required="" type="radio" value="10.04.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out4-11" name="out" required="" type="radio" value="11.04.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out4-12" name="out" required="" type="radio" value="12.04.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out4-13" name="out" required="" type="radio" value="13.04.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out4-14" name="out" required="" type="radio" value="14.04.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out4-15" name="out" required="" type="radio" value="15.04.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out4-16" name="out" required="" type="radio" value="16.04.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out4-17" name="out" required="" type="radio" value="17.04.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out4-18" name="out" required="" type="radio" value="18.04.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out4-19" name="out" required="" type="radio" value="19.04.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out4-20" name="out" required="" type="radio" value="20.04.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out4-21" name="out" required="" type="radio" value="21.04.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out4-22" name="out" required="" type="radio" value="22.04.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out4-23" name="out" required="" type="radio" value="23.04.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out4-24" name="out" required="" type="radio" value="24.04.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out4-25" name="out" required="" type="radio" value="25.04.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out4-26" name="out" required="" type="radio" value="26.04.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out4-27" name="out" required="" type="radio" value="27.04.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out4-28" name="out" required="" type="radio" value="28.04.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out4-29" name="out" required="" type="radio" value="29.04.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out4-30" name="out" required="" type="radio" value="30.04.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Май 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:6">
+        <input id="out5-1" name="out" required="" type="radio" value="01.05.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out5-2" name="out" required="" type="radio" value="02.05.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out5-3" name="out" required="" type="radio" value="03.05.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out5-4" name="out" required="" type="radio" value="04.05.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out5-5" name="out" required="" type="radio" value="05.05.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out5-6" name="out" required="" type="radio" value="06.05.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out5-7" name="out" required="" type="radio" value="07.05.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out5-8" name="out" required="" type="radio" value="08.05.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out5-9" name="out" required="" type="radio" value="09.05.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out5-10" name="out" required="" type="radio" value="10.05.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out5-11" name="out" required="" type="radio" value="11.05.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out5-12" name="out" required="" type="radio" value="12.05.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out5-13" name="out" required="" type="radio" value="13.05.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out5-14" name="out" required="" type="radio" value="14.05.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out5-15" name="out" required="" type="radio" value="15.05.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out5-16" name="out" required="" type="radio" value="16.05.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out5-17" name="out" required="" type="radio" value="17.05.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out5-18" name="out" required="" type="radio" value="18.05.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out5-19" name="out" required="" type="radio" value="19.05.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out5-20" name="out" required="" type="radio" value="20.05.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out5-21" name="out" required="" type="radio" value="21.05.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out5-22" name="out" required="" type="radio" value="22.05.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out5-23" name="out" required="" type="radio" value="23.05.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out5-24" name="out" required="" type="radio" value="24.05.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out5-25" name="out" required="" type="radio" value="25.05.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out5-26" name="out" required="" type="radio" value="26.05.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out5-27" name="out" required="" type="radio" value="27.05.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out5-28" name="out" required="" type="radio" value="28.05.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out5-29" name="out" required="" type="radio" value="29.05.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out5-30" name="out" required="" type="radio" value="30.05.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out5-31" name="out" required="" type="radio" value="31.05.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Июнь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:2">
+        <input id="out6-1" name="out" required="" type="radio" value="01.06.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out6-2" name="out" required="" type="radio" value="02.06.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out6-3" name="out" required="" type="radio" value="03.06.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out6-4" name="out" required="" type="radio" value="04.06.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out6-5" name="out" required="" type="radio" value="05.06.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out6-6" name="out" required="" type="radio" value="06.06.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out6-7" name="out" required="" type="radio" value="07.06.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out6-8" name="out" required="" type="radio" value="08.06.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out6-9" name="out" required="" type="radio" value="09.06.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out6-10" name="out" required="" type="radio" value="10.06.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out6-11" name="out" required="" type="radio" value="11.06.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out6-12" name="out" required="" type="radio" value="12.06.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out6-13" name="out" required="" type="radio" value="13.06.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out6-14" name="out" required="" type="radio" value="14.06.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out6-15" name="out" required="" type="radio" value="15.06.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out6-16" name="out" required="" type="radio" value="16.06.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out6-17" name="out" required="" type="radio" value="17.06.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out6-18" name="out" required="" type="radio" value="18.06.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out6-19" name="out" required="" type="radio" value="19.06.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out6-20" name="out" required="" type="radio" value="20.06.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out6-21" name="out" required="" type="radio" value="21.06.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out6-22" name="out" required="" type="radio" value="22.06.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out6-23" name="out" required="" type="radio" value="23.06.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out6-24" name="out" required="" type="radio" value="24.06.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out6-25" name="out" required="" type="radio" value="25.06.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out6-26" name="out" required="" type="radio" value="26.06.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out6-27" name="out" required="" type="radio" value="27.06.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out6-28" name="out" required="" type="radio" value="28.06.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out6-29" name="out" required="" type="radio" value="29.06.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out6-30" name="out" required="" type="radio" value="30.06.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Июль 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:4">
+        <input id="out7-1" name="out" required="" type="radio" value="01.07.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out7-2" name="out" required="" type="radio" value="02.07.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out7-3" name="out" required="" type="radio" value="03.07.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out7-4" name="out" required="" type="radio" value="04.07.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out7-5" name="out" required="" type="radio" value="05.07.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out7-6" name="out" required="" type="radio" value="06.07.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out7-7" name="out" required="" type="radio" value="07.07.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out7-8" name="out" required="" type="radio" value="08.07.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out7-9" name="out" required="" type="radio" value="09.07.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out7-10" name="out" required="" type="radio" value="10.07.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out7-11" name="out" required="" type="radio" value="11.07.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out7-12" name="out" required="" type="radio" value="12.07.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out7-13" name="out" required="" type="radio" value="13.07.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out7-14" name="out" required="" type="radio" value="14.07.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out7-15" name="out" required="" type="radio" value="15.07.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out7-16" name="out" required="" type="radio" value="16.07.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out7-17" name="out" required="" type="radio" value="17.07.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out7-18" name="out" required="" type="radio" value="18.07.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out7-19" name="out" required="" type="radio" value="19.07.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out7-20" name="out" required="" type="radio" value="20.07.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out7-21" name="out" required="" type="radio" value="21.07.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out7-22" name="out" required="" type="radio" value="22.07.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out7-23" name="out" required="" type="radio" value="23.07.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out7-24" name="out" required="" type="radio" value="24.07.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out7-25" name="out" required="" type="radio" value="25.07.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out7-26" name="out" required="" type="radio" value="26.07.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out7-27" name="out" required="" type="radio" value="27.07.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out7-28" name="out" required="" type="radio" value="28.07.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out7-29" name="out" required="" type="radio" value="29.07.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out7-30" name="out" required="" type="radio" value="30.07.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out7-31" name="out" required="" type="radio" value="31.07.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Август 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:7">
+        <input id="out8-1" name="out" required="" type="radio" value="01.08.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out8-2" name="out" required="" type="radio" value="02.08.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out8-3" name="out" required="" type="radio" value="03.08.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out8-4" name="out" required="" type="radio" value="04.08.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out8-5" name="out" required="" type="radio" value="05.08.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out8-6" name="out" required="" type="radio" value="06.08.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out8-7" name="out" required="" type="radio" value="07.08.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out8-8" name="out" required="" type="radio" value="08.08.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out8-9" name="out" required="" type="radio" value="09.08.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out8-10" name="out" required="" type="radio" value="10.08.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out8-11" name="out" required="" type="radio" value="11.08.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out8-12" name="out" required="" type="radio" value="12.08.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out8-13" name="out" required="" type="radio" value="13.08.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out8-14" name="out" required="" type="radio" value="14.08.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out8-15" name="out" required="" type="radio" value="15.08.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out8-16" name="out" required="" type="radio" value="16.08.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out8-17" name="out" required="" type="radio" value="17.08.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out8-18" name="out" required="" type="radio" value="18.08.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out8-19" name="out" required="" type="radio" value="19.08.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out8-20" name="out" required="" type="radio" value="20.08.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out8-21" name="out" required="" type="radio" value="21.08.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out8-22" name="out" required="" type="radio" value="22.08.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out8-23" name="out" required="" type="radio" value="23.08.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out8-24" name="out" required="" type="radio" value="24.08.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out8-25" name="out" required="" type="radio" value="25.08.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out8-26" name="out" required="" type="radio" value="26.08.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out8-27" name="out" required="" type="radio" value="27.08.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out8-28" name="out" required="" type="radio" value="28.08.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out8-29" name="out" required="" type="radio" value="29.08.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out8-30" name="out" required="" type="radio" value="30.08.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out8-31" name="out" required="" type="radio" value="31.08.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Сентябрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:3">
+        <input id="out9-1" name="out" required="" type="radio" value="01.09.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out9-2" name="out" required="" type="radio" value="02.09.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out9-3" name="out" required="" type="radio" value="03.09.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out9-4" name="out" required="" type="radio" value="04.09.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out9-5" name="out" required="" type="radio" value="05.09.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out9-6" name="out" required="" type="radio" value="06.09.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out9-7" name="out" required="" type="radio" value="07.09.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out9-8" name="out" required="" type="radio" value="08.09.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out9-9" name="out" required="" type="radio" value="09.09.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out9-10" name="out" required="" type="radio" value="10.09.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out9-11" name="out" required="" type="radio" value="11.09.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out9-12" name="out" required="" type="radio" value="12.09.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out9-13" name="out" required="" type="radio" value="13.09.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out9-14" name="out" required="" type="radio" value="14.09.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out9-15" name="out" required="" type="radio" value="15.09.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out9-16" name="out" required="" type="radio" value="16.09.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out9-17" name="out" required="" type="radio" value="17.09.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out9-18" name="out" required="" type="radio" value="18.09.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out9-19" name="out" required="" type="radio" value="19.09.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out9-20" name="out" required="" type="radio" value="20.09.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out9-21" name="out" required="" type="radio" value="21.09.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out9-22" name="out" required="" type="radio" value="22.09.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out9-23" name="out" required="" type="radio" value="23.09.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out9-24" name="out" required="" type="radio" value="24.09.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out9-25" name="out" required="" type="radio" value="25.09.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out9-26" name="out" required="" type="radio" value="26.09.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out9-27" name="out" required="" type="radio" value="27.09.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out9-28" name="out" required="" type="radio" value="28.09.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out9-29" name="out" required="" type="radio" value="29.09.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out9-30" name="out" required="" type="radio" value="30.09.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Октябрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:5">
+        <input id="out10-1" name="out" required="" type="radio" value="01.10.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out10-2" name="out" required="" type="radio" value="02.10.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out10-3" name="out" required="" type="radio" value="03.10.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out10-4" name="out" required="" type="radio" value="04.10.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out10-5" name="out" required="" type="radio" value="05.10.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out10-6" name="out" required="" type="radio" value="06.10.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out10-7" name="out" required="" type="radio" value="07.10.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out10-8" name="out" required="" type="radio" value="08.10.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out10-9" name="out" required="" type="radio" value="09.10.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out10-10" name="out" required="" type="radio" value="10.10.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out10-11" name="out" required="" type="radio" value="11.10.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out10-12" name="out" required="" type="radio" value="12.10.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out10-13" name="out" required="" type="radio" value="13.10.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out10-14" name="out" required="" type="radio" value="14.10.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out10-15" name="out" required="" type="radio" value="15.10.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out10-16" name="out" required="" type="radio" value="16.10.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out10-17" name="out" required="" type="radio" value="17.10.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out10-18" name="out" required="" type="radio" value="18.10.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out10-19" name="out" required="" type="radio" value="19.10.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out10-20" name="out" required="" type="radio" value="20.10.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out10-21" name="out" required="" type="radio" value="21.10.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out10-22" name="out" required="" type="radio" value="22.10.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out10-23" name="out" required="" type="radio" value="23.10.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out10-24" name="out" required="" type="radio" value="24.10.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out10-25" name="out" required="" type="radio" value="25.10.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out10-26" name="out" required="" type="radio" value="26.10.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out10-27" name="out" required="" type="radio" value="27.10.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out10-28" name="out" required="" type="radio" value="28.10.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out10-29" name="out" required="" type="radio" value="29.10.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out10-30" name="out" required="" type="radio" value="30.10.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out10-31" name="out" required="" type="radio" value="31.10.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Ноябрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:1">
+        <input id="out11-1" name="out" required="" type="radio" value="01.11.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out11-2" name="out" required="" type="radio" value="02.11.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out11-3" name="out" required="" type="radio" value="03.11.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out11-4" name="out" required="" type="radio" value="04.11.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out11-5" name="out" required="" type="radio" value="05.11.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out11-6" name="out" required="" type="radio" value="06.11.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out11-7" name="out" required="" type="radio" value="07.11.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out11-8" name="out" required="" type="radio" value="08.11.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out11-9" name="out" required="" type="radio" value="09.11.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out11-10" name="out" required="" type="radio" value="10.11.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out11-11" name="out" required="" type="radio" value="11.11.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out11-12" name="out" required="" type="radio" value="12.11.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out11-13" name="out" required="" type="radio" value="13.11.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out11-14" name="out" required="" type="radio" value="14.11.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out11-15" name="out" required="" type="radio" value="15.11.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out11-16" name="out" required="" type="radio" value="16.11.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out11-17" name="out" required="" type="radio" value="17.11.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out11-18" name="out" required="" type="radio" value="18.11.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out11-19" name="out" required="" type="radio" value="19.11.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out11-20" name="out" required="" type="radio" value="20.11.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out11-21" name="out" required="" type="radio" value="21.11.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out11-22" name="out" required="" type="radio" value="22.11.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out11-23" name="out" required="" type="radio" value="23.11.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out11-24" name="out" required="" type="radio" value="24.11.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out11-25" name="out" required="" type="radio" value="25.11.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out11-26" name="out" required="" type="radio" value="26.11.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out11-27" name="out" required="" type="radio" value="27.11.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out11-28" name="out" required="" type="radio" value="28.11.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out11-29" name="out" required="" type="radio" value="29.11.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out11-30" name="out" required="" type="radio" value="30.11.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Декабрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:3">
+        <input id="out12-1" name="out" required="" type="radio" value="01.12.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out12-2" name="out" required="" type="radio" value="02.12.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out12-3" name="out" required="" type="radio" value="03.12.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out12-4" name="out" required="" type="radio" value="04.12.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out12-5" name="out" required="" type="radio" value="05.12.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out12-6" name="out" required="" type="radio" value="06.12.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out12-7" name="out" required="" type="radio" value="07.12.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out12-8" name="out" required="" type="radio" value="08.12.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out12-9" name="out" required="" type="radio" value="09.12.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out12-10" name="out" required="" type="radio" value="10.12.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out12-11" name="out" required="" type="radio" value="11.12.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="out12-12" name="out" required="" type="radio" value="12.12.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="out12-13" name="out" required="" type="radio" value="13.12.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="out12-14" name="out" required="" type="radio" value="14.12.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="out12-15" name="out" required="" type="radio" value="15.12.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="out12-16" name="out" required="" type="radio" value="16.12.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="out12-17" name="out" required="" type="radio" value="17.12.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="out12-18" name="out" required="" type="radio" value="18.12.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+      </div>
+     </div>
+    </details>
+    <details class="picker" name="route">
+     <summary>
+      Обратно
+      <b>
+       Выберите дату
+      </b>
+     </summary>
+     <div class="calendar">
+      <h4>
+       Декабрь 2026
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:5">
+        <input id="back0-18" name="back" required="" type="radio" value="18.12.2026"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back0-19" name="back" required="" type="radio" value="19.12.2026"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back0-20" name="back" required="" type="radio" value="20.12.2026"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back0-21" name="back" required="" type="radio" value="21.12.2026"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back0-22" name="back" required="" type="radio" value="22.12.2026"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back0-23" name="back" required="" type="radio" value="23.12.2026"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back0-24" name="back" required="" type="radio" value="24.12.2026"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back0-25" name="back" required="" type="radio" value="25.12.2026"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back0-26" name="back" required="" type="radio" value="26.12.2026"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back0-27" name="back" required="" type="radio" value="27.12.2026"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back0-28" name="back" required="" type="radio" value="28.12.2026"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back0-29" name="back" required="" type="radio" value="29.12.2026"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back0-30" name="back" required="" type="radio" value="30.12.2026"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back0-31" name="back" required="" type="radio" value="31.12.2026"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Январь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:5">
+        <input id="back1-1" name="back" required="" type="radio" value="01.01.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back1-2" name="back" required="" type="radio" value="02.01.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back1-3" name="back" required="" type="radio" value="03.01.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back1-4" name="back" required="" type="radio" value="04.01.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back1-5" name="back" required="" type="radio" value="05.01.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back1-6" name="back" required="" type="radio" value="06.01.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back1-7" name="back" required="" type="radio" value="07.01.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back1-8" name="back" required="" type="radio" value="08.01.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back1-9" name="back" required="" type="radio" value="09.01.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back1-10" name="back" required="" type="radio" value="10.01.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back1-11" name="back" required="" type="radio" value="11.01.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back1-12" name="back" required="" type="radio" value="12.01.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back1-13" name="back" required="" type="radio" value="13.01.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back1-14" name="back" required="" type="radio" value="14.01.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back1-15" name="back" required="" type="radio" value="15.01.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back1-16" name="back" required="" type="radio" value="16.01.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back1-17" name="back" required="" type="radio" value="17.01.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back1-18" name="back" required="" type="radio" value="18.01.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back1-19" name="back" required="" type="radio" value="19.01.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back1-20" name="back" required="" type="radio" value="20.01.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back1-21" name="back" required="" type="radio" value="21.01.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back1-22" name="back" required="" type="radio" value="22.01.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back1-23" name="back" required="" type="radio" value="23.01.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back1-24" name="back" required="" type="radio" value="24.01.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back1-25" name="back" required="" type="radio" value="25.01.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back1-26" name="back" required="" type="radio" value="26.01.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back1-27" name="back" required="" type="radio" value="27.01.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back1-28" name="back" required="" type="radio" value="28.01.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back1-29" name="back" required="" type="radio" value="29.01.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back1-30" name="back" required="" type="radio" value="30.01.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back1-31" name="back" required="" type="radio" value="31.01.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Февраль 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:1">
+        <input id="back2-1" name="back" required="" type="radio" value="01.02.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back2-2" name="back" required="" type="radio" value="02.02.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back2-3" name="back" required="" type="radio" value="03.02.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back2-4" name="back" required="" type="radio" value="04.02.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back2-5" name="back" required="" type="radio" value="05.02.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back2-6" name="back" required="" type="radio" value="06.02.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back2-7" name="back" required="" type="radio" value="07.02.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back2-8" name="back" required="" type="radio" value="08.02.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back2-9" name="back" required="" type="radio" value="09.02.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back2-10" name="back" required="" type="radio" value="10.02.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back2-11" name="back" required="" type="radio" value="11.02.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back2-12" name="back" required="" type="radio" value="12.02.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back2-13" name="back" required="" type="radio" value="13.02.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back2-14" name="back" required="" type="radio" value="14.02.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back2-15" name="back" required="" type="radio" value="15.02.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back2-16" name="back" required="" type="radio" value="16.02.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back2-17" name="back" required="" type="radio" value="17.02.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back2-18" name="back" required="" type="radio" value="18.02.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back2-19" name="back" required="" type="radio" value="19.02.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back2-20" name="back" required="" type="radio" value="20.02.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back2-21" name="back" required="" type="radio" value="21.02.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back2-22" name="back" required="" type="radio" value="22.02.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back2-23" name="back" required="" type="radio" value="23.02.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back2-24" name="back" required="" type="radio" value="24.02.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back2-25" name="back" required="" type="radio" value="25.02.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back2-26" name="back" required="" type="radio" value="26.02.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back2-27" name="back" required="" type="radio" value="27.02.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back2-28" name="back" required="" type="radio" value="28.02.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+      </div>
+      <h4>
+       Март 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:1">
+        <input id="back3-1" name="back" required="" type="radio" value="01.03.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back3-2" name="back" required="" type="radio" value="02.03.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back3-3" name="back" required="" type="radio" value="03.03.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back3-4" name="back" required="" type="radio" value="04.03.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back3-5" name="back" required="" type="radio" value="05.03.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back3-6" name="back" required="" type="radio" value="06.03.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back3-7" name="back" required="" type="radio" value="07.03.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back3-8" name="back" required="" type="radio" value="08.03.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back3-9" name="back" required="" type="radio" value="09.03.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back3-10" name="back" required="" type="radio" value="10.03.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back3-11" name="back" required="" type="radio" value="11.03.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back3-12" name="back" required="" type="radio" value="12.03.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back3-13" name="back" required="" type="radio" value="13.03.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back3-14" name="back" required="" type="radio" value="14.03.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back3-15" name="back" required="" type="radio" value="15.03.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back3-16" name="back" required="" type="radio" value="16.03.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back3-17" name="back" required="" type="radio" value="17.03.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back3-18" name="back" required="" type="radio" value="18.03.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back3-19" name="back" required="" type="radio" value="19.03.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back3-20" name="back" required="" type="radio" value="20.03.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back3-21" name="back" required="" type="radio" value="21.03.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back3-22" name="back" required="" type="radio" value="22.03.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back3-23" name="back" required="" type="radio" value="23.03.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back3-24" name="back" required="" type="radio" value="24.03.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back3-25" name="back" required="" type="radio" value="25.03.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back3-26" name="back" required="" type="radio" value="26.03.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back3-27" name="back" required="" type="radio" value="27.03.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back3-28" name="back" required="" type="radio" value="28.03.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back3-29" name="back" required="" type="radio" value="29.03.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back3-30" name="back" required="" type="radio" value="30.03.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back3-31" name="back" required="" type="radio" value="31.03.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Апрель 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:4">
+        <input id="back4-1" name="back" required="" type="radio" value="01.04.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back4-2" name="back" required="" type="radio" value="02.04.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back4-3" name="back" required="" type="radio" value="03.04.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back4-4" name="back" required="" type="radio" value="04.04.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back4-5" name="back" required="" type="radio" value="05.04.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back4-6" name="back" required="" type="radio" value="06.04.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back4-7" name="back" required="" type="radio" value="07.04.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back4-8" name="back" required="" type="radio" value="08.04.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back4-9" name="back" required="" type="radio" value="09.04.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back4-10" name="back" required="" type="radio" value="10.04.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back4-11" name="back" required="" type="radio" value="11.04.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back4-12" name="back" required="" type="radio" value="12.04.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back4-13" name="back" required="" type="radio" value="13.04.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back4-14" name="back" required="" type="radio" value="14.04.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back4-15" name="back" required="" type="radio" value="15.04.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back4-16" name="back" required="" type="radio" value="16.04.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back4-17" name="back" required="" type="radio" value="17.04.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back4-18" name="back" required="" type="radio" value="18.04.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back4-19" name="back" required="" type="radio" value="19.04.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back4-20" name="back" required="" type="radio" value="20.04.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back4-21" name="back" required="" type="radio" value="21.04.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back4-22" name="back" required="" type="radio" value="22.04.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back4-23" name="back" required="" type="radio" value="23.04.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back4-24" name="back" required="" type="radio" value="24.04.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back4-25" name="back" required="" type="radio" value="25.04.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back4-26" name="back" required="" type="radio" value="26.04.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back4-27" name="back" required="" type="radio" value="27.04.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back4-28" name="back" required="" type="radio" value="28.04.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back4-29" name="back" required="" type="radio" value="29.04.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back4-30" name="back" required="" type="radio" value="30.04.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Май 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:6">
+        <input id="back5-1" name="back" required="" type="radio" value="01.05.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back5-2" name="back" required="" type="radio" value="02.05.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back5-3" name="back" required="" type="radio" value="03.05.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back5-4" name="back" required="" type="radio" value="04.05.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back5-5" name="back" required="" type="radio" value="05.05.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back5-6" name="back" required="" type="radio" value="06.05.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back5-7" name="back" required="" type="radio" value="07.05.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back5-8" name="back" required="" type="radio" value="08.05.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back5-9" name="back" required="" type="radio" value="09.05.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back5-10" name="back" required="" type="radio" value="10.05.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back5-11" name="back" required="" type="radio" value="11.05.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back5-12" name="back" required="" type="radio" value="12.05.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back5-13" name="back" required="" type="radio" value="13.05.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back5-14" name="back" required="" type="radio" value="14.05.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back5-15" name="back" required="" type="radio" value="15.05.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back5-16" name="back" required="" type="radio" value="16.05.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back5-17" name="back" required="" type="radio" value="17.05.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back5-18" name="back" required="" type="radio" value="18.05.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back5-19" name="back" required="" type="radio" value="19.05.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back5-20" name="back" required="" type="radio" value="20.05.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back5-21" name="back" required="" type="radio" value="21.05.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back5-22" name="back" required="" type="radio" value="22.05.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back5-23" name="back" required="" type="radio" value="23.05.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back5-24" name="back" required="" type="radio" value="24.05.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back5-25" name="back" required="" type="radio" value="25.05.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back5-26" name="back" required="" type="radio" value="26.05.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back5-27" name="back" required="" type="radio" value="27.05.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back5-28" name="back" required="" type="radio" value="28.05.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back5-29" name="back" required="" type="radio" value="29.05.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back5-30" name="back" required="" type="radio" value="30.05.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back5-31" name="back" required="" type="radio" value="31.05.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Июнь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:2">
+        <input id="back6-1" name="back" required="" type="radio" value="01.06.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back6-2" name="back" required="" type="radio" value="02.06.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back6-3" name="back" required="" type="radio" value="03.06.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back6-4" name="back" required="" type="radio" value="04.06.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back6-5" name="back" required="" type="radio" value="05.06.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back6-6" name="back" required="" type="radio" value="06.06.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back6-7" name="back" required="" type="radio" value="07.06.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back6-8" name="back" required="" type="radio" value="08.06.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back6-9" name="back" required="" type="radio" value="09.06.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back6-10" name="back" required="" type="radio" value="10.06.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back6-11" name="back" required="" type="radio" value="11.06.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back6-12" name="back" required="" type="radio" value="12.06.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back6-13" name="back" required="" type="radio" value="13.06.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back6-14" name="back" required="" type="radio" value="14.06.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back6-15" name="back" required="" type="radio" value="15.06.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back6-16" name="back" required="" type="radio" value="16.06.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back6-17" name="back" required="" type="radio" value="17.06.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back6-18" name="back" required="" type="radio" value="18.06.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back6-19" name="back" required="" type="radio" value="19.06.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back6-20" name="back" required="" type="radio" value="20.06.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back6-21" name="back" required="" type="radio" value="21.06.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back6-22" name="back" required="" type="radio" value="22.06.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back6-23" name="back" required="" type="radio" value="23.06.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back6-24" name="back" required="" type="radio" value="24.06.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back6-25" name="back" required="" type="radio" value="25.06.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back6-26" name="back" required="" type="radio" value="26.06.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back6-27" name="back" required="" type="radio" value="27.06.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back6-28" name="back" required="" type="radio" value="28.06.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back6-29" name="back" required="" type="radio" value="29.06.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back6-30" name="back" required="" type="radio" value="30.06.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Июль 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:4">
+        <input id="back7-1" name="back" required="" type="radio" value="01.07.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back7-2" name="back" required="" type="radio" value="02.07.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back7-3" name="back" required="" type="radio" value="03.07.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back7-4" name="back" required="" type="radio" value="04.07.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back7-5" name="back" required="" type="radio" value="05.07.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back7-6" name="back" required="" type="radio" value="06.07.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back7-7" name="back" required="" type="radio" value="07.07.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back7-8" name="back" required="" type="radio" value="08.07.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back7-9" name="back" required="" type="radio" value="09.07.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back7-10" name="back" required="" type="radio" value="10.07.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back7-11" name="back" required="" type="radio" value="11.07.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back7-12" name="back" required="" type="radio" value="12.07.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back7-13" name="back" required="" type="radio" value="13.07.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back7-14" name="back" required="" type="radio" value="14.07.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back7-15" name="back" required="" type="radio" value="15.07.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back7-16" name="back" required="" type="radio" value="16.07.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back7-17" name="back" required="" type="radio" value="17.07.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back7-18" name="back" required="" type="radio" value="18.07.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back7-19" name="back" required="" type="radio" value="19.07.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back7-20" name="back" required="" type="radio" value="20.07.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back7-21" name="back" required="" type="radio" value="21.07.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back7-22" name="back" required="" type="radio" value="22.07.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back7-23" name="back" required="" type="radio" value="23.07.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back7-24" name="back" required="" type="radio" value="24.07.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back7-25" name="back" required="" type="radio" value="25.07.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back7-26" name="back" required="" type="radio" value="26.07.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back7-27" name="back" required="" type="radio" value="27.07.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back7-28" name="back" required="" type="radio" value="28.07.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back7-29" name="back" required="" type="radio" value="29.07.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back7-30" name="back" required="" type="radio" value="30.07.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back7-31" name="back" required="" type="radio" value="31.07.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Август 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:7">
+        <input id="back8-1" name="back" required="" type="radio" value="01.08.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back8-2" name="back" required="" type="radio" value="02.08.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back8-3" name="back" required="" type="radio" value="03.08.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back8-4" name="back" required="" type="radio" value="04.08.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back8-5" name="back" required="" type="radio" value="05.08.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back8-6" name="back" required="" type="radio" value="06.08.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back8-7" name="back" required="" type="radio" value="07.08.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back8-8" name="back" required="" type="radio" value="08.08.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back8-9" name="back" required="" type="radio" value="09.08.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back8-10" name="back" required="" type="radio" value="10.08.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back8-11" name="back" required="" type="radio" value="11.08.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back8-12" name="back" required="" type="radio" value="12.08.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back8-13" name="back" required="" type="radio" value="13.08.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back8-14" name="back" required="" type="radio" value="14.08.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back8-15" name="back" required="" type="radio" value="15.08.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back8-16" name="back" required="" type="radio" value="16.08.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back8-17" name="back" required="" type="radio" value="17.08.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back8-18" name="back" required="" type="radio" value="18.08.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back8-19" name="back" required="" type="radio" value="19.08.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back8-20" name="back" required="" type="radio" value="20.08.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back8-21" name="back" required="" type="radio" value="21.08.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back8-22" name="back" required="" type="radio" value="22.08.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back8-23" name="back" required="" type="radio" value="23.08.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back8-24" name="back" required="" type="radio" value="24.08.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back8-25" name="back" required="" type="radio" value="25.08.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back8-26" name="back" required="" type="radio" value="26.08.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back8-27" name="back" required="" type="radio" value="27.08.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back8-28" name="back" required="" type="radio" value="28.08.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back8-29" name="back" required="" type="radio" value="29.08.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back8-30" name="back" required="" type="radio" value="30.08.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back8-31" name="back" required="" type="radio" value="31.08.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Сентябрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:3">
+        <input id="back9-1" name="back" required="" type="radio" value="01.09.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back9-2" name="back" required="" type="radio" value="02.09.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back9-3" name="back" required="" type="radio" value="03.09.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back9-4" name="back" required="" type="radio" value="04.09.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back9-5" name="back" required="" type="radio" value="05.09.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back9-6" name="back" required="" type="radio" value="06.09.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back9-7" name="back" required="" type="radio" value="07.09.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back9-8" name="back" required="" type="radio" value="08.09.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back9-9" name="back" required="" type="radio" value="09.09.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back9-10" name="back" required="" type="radio" value="10.09.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back9-11" name="back" required="" type="radio" value="11.09.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back9-12" name="back" required="" type="radio" value="12.09.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back9-13" name="back" required="" type="radio" value="13.09.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back9-14" name="back" required="" type="radio" value="14.09.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back9-15" name="back" required="" type="radio" value="15.09.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back9-16" name="back" required="" type="radio" value="16.09.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back9-17" name="back" required="" type="radio" value="17.09.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back9-18" name="back" required="" type="radio" value="18.09.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back9-19" name="back" required="" type="radio" value="19.09.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back9-20" name="back" required="" type="radio" value="20.09.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back9-21" name="back" required="" type="radio" value="21.09.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back9-22" name="back" required="" type="radio" value="22.09.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back9-23" name="back" required="" type="radio" value="23.09.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back9-24" name="back" required="" type="radio" value="24.09.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back9-25" name="back" required="" type="radio" value="25.09.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back9-26" name="back" required="" type="radio" value="26.09.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back9-27" name="back" required="" type="radio" value="27.09.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back9-28" name="back" required="" type="radio" value="28.09.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back9-29" name="back" required="" type="radio" value="29.09.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back9-30" name="back" required="" type="radio" value="30.09.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Октябрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:5">
+        <input id="back10-1" name="back" required="" type="radio" value="01.10.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back10-2" name="back" required="" type="radio" value="02.10.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back10-3" name="back" required="" type="radio" value="03.10.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back10-4" name="back" required="" type="radio" value="04.10.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back10-5" name="back" required="" type="radio" value="05.10.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back10-6" name="back" required="" type="radio" value="06.10.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back10-7" name="back" required="" type="radio" value="07.10.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back10-8" name="back" required="" type="radio" value="08.10.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back10-9" name="back" required="" type="radio" value="09.10.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back10-10" name="back" required="" type="radio" value="10.10.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back10-11" name="back" required="" type="radio" value="11.10.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back10-12" name="back" required="" type="radio" value="12.10.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back10-13" name="back" required="" type="radio" value="13.10.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back10-14" name="back" required="" type="radio" value="14.10.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back10-15" name="back" required="" type="radio" value="15.10.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back10-16" name="back" required="" type="radio" value="16.10.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back10-17" name="back" required="" type="radio" value="17.10.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back10-18" name="back" required="" type="radio" value="18.10.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back10-19" name="back" required="" type="radio" value="19.10.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back10-20" name="back" required="" type="radio" value="20.10.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back10-21" name="back" required="" type="radio" value="21.10.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back10-22" name="back" required="" type="radio" value="22.10.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back10-23" name="back" required="" type="radio" value="23.10.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back10-24" name="back" required="" type="radio" value="24.10.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back10-25" name="back" required="" type="radio" value="25.10.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back10-26" name="back" required="" type="radio" value="26.10.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back10-27" name="back" required="" type="radio" value="27.10.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back10-28" name="back" required="" type="radio" value="28.10.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back10-29" name="back" required="" type="radio" value="29.10.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back10-30" name="back" required="" type="radio" value="30.10.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back10-31" name="back" required="" type="radio" value="31.10.2027"/>
+        <span>
+         31
+        </span>
+       </label>
+      </div>
+      <h4>
+       Ноябрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:1">
+        <input id="back11-1" name="back" required="" type="radio" value="01.11.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back11-2" name="back" required="" type="radio" value="02.11.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back11-3" name="back" required="" type="radio" value="03.11.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back11-4" name="back" required="" type="radio" value="04.11.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back11-5" name="back" required="" type="radio" value="05.11.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back11-6" name="back" required="" type="radio" value="06.11.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back11-7" name="back" required="" type="radio" value="07.11.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back11-8" name="back" required="" type="radio" value="08.11.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back11-9" name="back" required="" type="radio" value="09.11.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back11-10" name="back" required="" type="radio" value="10.11.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back11-11" name="back" required="" type="radio" value="11.11.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back11-12" name="back" required="" type="radio" value="12.11.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back11-13" name="back" required="" type="radio" value="13.11.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back11-14" name="back" required="" type="radio" value="14.11.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back11-15" name="back" required="" type="radio" value="15.11.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back11-16" name="back" required="" type="radio" value="16.11.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back11-17" name="back" required="" type="radio" value="17.11.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back11-18" name="back" required="" type="radio" value="18.11.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back11-19" name="back" required="" type="radio" value="19.11.2027"/>
+        <span>
+         19
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back11-20" name="back" required="" type="radio" value="20.11.2027"/>
+        <span>
+         20
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back11-21" name="back" required="" type="radio" value="21.11.2027"/>
+        <span>
+         21
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back11-22" name="back" required="" type="radio" value="22.11.2027"/>
+        <span>
+         22
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back11-23" name="back" required="" type="radio" value="23.11.2027"/>
+        <span>
+         23
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back11-24" name="back" required="" type="radio" value="24.11.2027"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back11-25" name="back" required="" type="radio" value="25.11.2027"/>
+        <span>
+         25
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back11-26" name="back" required="" type="radio" value="26.11.2027"/>
+        <span>
+         26
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back11-27" name="back" required="" type="radio" value="27.11.2027"/>
+        <span>
+         27
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back11-28" name="back" required="" type="radio" value="28.11.2027"/>
+        <span>
+         28
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back11-29" name="back" required="" type="radio" value="29.11.2027"/>
+        <span>
+         29
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back11-30" name="back" required="" type="radio" value="30.11.2027"/>
+        <span>
+         30
+        </span>
+       </label>
+      </div>
+      <h4>
+       Декабрь 2027
+      </h4>
+      <div class="days">
+       <small>
+        Пн
+       </small>
+       <small>
+        Вт
+       </small>
+       <small>
+        Ср
+       </small>
+       <small>
+        Чт
+       </small>
+       <small>
+        Пт
+       </small>
+       <small>
+        Сб
+       </small>
+       <small>
+        Вс
+       </small>
+       <label style="grid-column:3">
+        <input id="back12-1" name="back" required="" type="radio" value="01.12.2027"/>
+        <span>
+         1
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back12-2" name="back" required="" type="radio" value="02.12.2027"/>
+        <span>
+         2
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back12-3" name="back" required="" type="radio" value="03.12.2027"/>
+        <span>
+         3
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back12-4" name="back" required="" type="radio" value="04.12.2027"/>
+        <span>
+         4
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back12-5" name="back" required="" type="radio" value="05.12.2027"/>
+        <span>
+         5
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back12-6" name="back" required="" type="radio" value="06.12.2027"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back12-7" name="back" required="" type="radio" value="07.12.2027"/>
+        <span>
+         7
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back12-8" name="back" required="" type="radio" value="08.12.2027"/>
+        <span>
+         8
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back12-9" name="back" required="" type="radio" value="09.12.2027"/>
+        <span>
+         9
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back12-10" name="back" required="" type="radio" value="10.12.2027"/>
+        <span>
+         10
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back12-11" name="back" required="" type="radio" value="11.12.2027"/>
+        <span>
+         11
+        </span>
+       </label>
+       <label style="grid-column:7">
+        <input id="back12-12" name="back" required="" type="radio" value="12.12.2027"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label style="grid-column:1">
+        <input id="back12-13" name="back" required="" type="radio" value="13.12.2027"/>
+        <span>
+         13
+        </span>
+       </label>
+       <label style="grid-column:2">
+        <input id="back12-14" name="back" required="" type="radio" value="14.12.2027"/>
+        <span>
+         14
+        </span>
+       </label>
+       <label style="grid-column:3">
+        <input id="back12-15" name="back" required="" type="radio" value="15.12.2027"/>
+        <span>
+         15
+        </span>
+       </label>
+       <label style="grid-column:4">
+        <input id="back12-16" name="back" required="" type="radio" value="16.12.2027"/>
+        <span>
+         16
+        </span>
+       </label>
+       <label style="grid-column:5">
+        <input id="back12-17" name="back" required="" type="radio" value="17.12.2027"/>
+        <span>
+         17
+        </span>
+       </label>
+       <label style="grid-column:6">
+        <input id="back12-18" name="back" required="" type="radio" value="18.12.2027"/>
+        <span>
+         18
+        </span>
+       </label>
+      </div>
+     </div>
+    </details>
+    <label>
+     Пассажиры
+     <select>
+      <option>
+       1
+      </option>
+      <option>
+       2
+      </option>
+      <option>
+       3
+      </option>
+      <option>
+       4
+      </option>
+      <option>
+       5
+      </option>
+      <option>
+       6
+      </option>
+      <option>
+       7
+      </option>
+      <option>
+       8
+      </option>
+     </select>
+    </label>
+    <button class="primary">
+     Найти рейсы
+    </button>
+   </form>
+   <section class="wrap">
+    <small>
+     КАК ЭТО РАБОТАЕТ
+    </small>
+    <h2>
+     Сделаем авиаперелёты доступными вместе!
+    </h2>
+    <!-- У всех переключателей одно имя, поэтому выбрать можно только один вариант -->
+    <div class="three steps">
+     <article>
+      <div class="art">
+      </div>
+      <h3>
+       01　Выберите дату
+      </h3>
+      <label>
+       Дата путешествия
+       <input type="date"/>
+      </label>
+     </article>
+     <article>
+      <div class="art middle">
+      </div>
+      <h3>
+       02　Соберите пассажиров
+      </h3>
+      <p>
+       Бронирований из 48
+      </p>
+      <div class="choices">
+       <label>
+        <input id="n6" name="load" type="radio"/>
+        <span>
+         6
+        </span>
+       </label>
+       <label>
+        <input id="n12" name="load" type="radio"/>
+        <span>
+         12
+        </span>
+       </label>
+       <label>
+        <input checked="" id="n24" name="load" type="radio"/>
+        <span>
+         24
+        </span>
+       </label>
+       <label>
+        <input id="n36" name="load" type="radio"/>
+        <span>
+         36
+        </span>
+       </label>
+      </div>
+     </article>
+     <article>
+      <div class="art end">
+      </div>
+      <h3>
+       03　Получите скидку
+      </h3>
+      <p>
+       Вероятность вылета
+      </p>
+      <div class="track">
+       <i>
+       </i>
+      </div>
+      <strong class="estimate">
+      </strong>
+      <p>
+       При заполнении более 50% цена снижается на 15%.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section class="wrap" id="offers">
+    <h2>
+     Акции
+    </h2>
+    <div class="three">
+     <article class="offer">
+      <div class="art deal d0">
+      </div>
+      <h3>
+       Друзья летят дешевле
+      </h3>
+      <p>
+       Скидка 10% при покупке от двух билетов.
+      </p>
+      <button popovertarget="deal0" type="button">
+       Подробнее →
+      </button>
+     </article>
+     <section class="dialog" id="deal0" popover="">
+      <button aria-label="Закрыть" class="close" popovertarget="deal0" popovertargetaction="hide" type="button">
+       ×
+      </button>
+      <h2>
+       Друзья летят дешевле
+      </h2>
+      <p>
+       Скидка 10% при покупке от двух билетов. Выберите даты в поиске и проверьте условия доступного тарифа.
+      </p>
+     </section>
+     <article class="offer">
+      <div class="art deal d1">
+      </div>
+      <h3>
+       Зимние направления
+      </h3>
+      <p>
+       Багаж для лыж включён в зимний тариф.
+      </p>
+      <button popovertarget="deal1" type="button">
+       Подробнее →
+      </button>
+     </article>
+     <section class="dialog" id="deal1" popover="">
+      <button aria-label="Закрыть" class="close" popovertarget="deal1" popovertargetaction="hide" type="button">
+       ×
+      </button>
+      <h2>
+       Зимние направления
+      </h2>
+      <p>
+       Багаж для лыж включён в зимний тариф. Выберите даты в поиске и проверьте условия доступного тарифа.
+      </p>
+     </section>
+     <article class="offer">
+      <div class="art deal d2">
+      </div>
+      <h3>
+       Путешествуй по России
+      </h3>
+      <p>
+       Специальные тарифы на рейсы к морю.
+      </p>
+      <button popovertarget="deal2" type="button">
+       Подробнее →
+      </button>
+     </article>
+     <section class="dialog" id="deal2" popover="">
+      <button aria-label="Закрыть" class="close" popovertarget="deal2" popovertargetaction="hide" type="button">
+       ×
+      </button>
+      <h2>
+       Путешествуй по России
+      </h2>
+      <p>
+       Специальные тарифы на рейсы к морю. Выберите даты в поиске и проверьте условия доступного тарифа.
+      </p>
+     </section>
+    </div>
+   </section>
+   <section class="wrap box" id="trust">
+    <h2>
+     Почему нам доверяют
+    </h2>
+    <p>
+     До оформления вы видите цену билета, условия перевозки багажа и вероятность вылета. По коду бронирования можно проверить оба рейса и выбрать кресло.
+    </p>
+   </section>
+   <section class="wrap box">
+    <h2>
+     Закрытые акции
+    </h2>
+    <form action="#thanks">
+     <label>
+      Электронная почта
+      <input required="" type="email"/>
+     </label>
+     <label>
+      <input required="" type="checkbox"/>
+      Согласен на обработку персональных данных
+     </label>
+     <label>
+      <input required="" type="checkbox"/>
+      Ознакомлен с условиями акций
+     </label>
+     <a href="#rules">
+      Правила использования акций
+     </a>
+     <button class="primary">
+      Подписаться
+     </button>
+    </form>
+    <p id="thanks">
+     Спасибо за интерес к акциям EasyFlight!
+    </p>
+    <p id="rules">
+     Скидки действуют на указанные направления и не суммируются.
+    </p>
+   </section>
+  </main>
+  <!-- В подвале находятся контакты и дополнительные ссылки -->
+  <footer>
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <a href="tel:88001112233">
+    8 (800) 111-22-33
+   </a>
+   <div aria-label="Социальные сети" class="socials">
+    <button aria-label="ВКонтакте" popovertarget="social-vk" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M2 5h4c.3 6 3 9 5 10V5h4v6c2-1 4-4 5-6h4c-1 4-4 7-5 8 2 1 5 4 6 7h-5c-1-3-3-5-5-5v5h-1C6 20 2 14 2 5Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Telegram" popovertarget="social-telegram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="m2 11 20-8c1-.4 2 .2 1.5 2l-3 16c-.2 1-1 1.4-2 .7l-5-4-3 3 .5-5L20 6 9 13l-5-1c-2-.4-2-1 0-2Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="YouTube" popovertarget="social-youtube" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M23 7c-.3-2-1-3-3-3H5C3 4 2 5 2 7v10c0 2 1 3 3 3h15c2 0 3-1 3-3Z">
+      </path>
+      <path d="m10 8 7 4-7 4Z" fill="#6493e6">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Instagram" popovertarget="social-instagram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <rect fill="none" height="18" rx="5" stroke="currentColor" stroke-width="2" width="18" x="3" y="3">
+      </rect>
+      <circle cx="12" cy="12" fill="none" r="4" stroke="currentColor" stroke-width="2">
+      </circle>
+      <circle cx="18" cy="6" r="1.3">
+      </circle>
+     </svg>
+    </button>
+   </div>
+   <nav aria-label="Дополнительное меню">
+    <a href="index.html#trust">
+     О компании
+    </a>
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="booking_management.html">
+     Мои рейсы
+    </a>
+    <a href="profile.html">
+     Профиль
+    </a>
+   </nav>
+  </footer>
+  <section class="dialog" id="social-vk" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-vk" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    ВКонтакте
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в ВКонтакте.
+   </p>
+  </section>
+  <section class="dialog" id="social-telegram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-telegram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Telegram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Telegram.
+   </p>
+  </section>
+  <section class="dialog" id="social-youtube" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-youtube" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    YouTube
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в YouTube.
+   </p>
+  </section>
+  <section class="dialog" id="social-instagram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-instagram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Instagram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Instagram.
+   </p>
+  </section>
+ </body>
+</html>

@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Выбор места — EasyFlight
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- Шапка и меню помогают перейти на другие страницы -->
+  <header class="bar">
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <nav aria-label="Основное меню">
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="index.html#search">
+     Поиск
+    </a>
+    <a href="booking_management.html">
+     Регистрация на рейс
+    </a>
+    <a href="login.html">
+     Личный кабинет
+    </a>
+   </nav>
+  </header>
+  <main>
+   <!-- Одна группа radio позволяет выбрать только одно свободное кресло -->
+   <div class="container">
+    <div class="seat-heading">
+     <p class="eyebrow">
+      Пусть путешествие будет удобным
+     </p>
+     <h1>
+      Выбор места · Bombardier CRJ200
+     </h1>
+     <p>
+      Выберите кресло на схеме самолёта.
+     </p>
+    </div>
+    <form action="payment.html" class="seat-layout" method="get">
+     <section aria-labelledby="map-title" class="map-panel">
+      <h2 id="map-title">
+       Вид сверху
+      </h2>
+      <div class="legend">
+       <span>
+        <i>
+        </i>
+        Свободно
+       </span>
+       <span>
+        <i class="taken">
+        </i>
+        Занято
+       </span>
+       <span>
+        <i class="chosen">
+        </i>
+        Выбрано
+       </span>
+      </div>
+      <div class="aircraft-stage">
+       <div aria-hidden="true" class="wing left-wing">
+       </div>
+       <div aria-hidden="true" class="wing right-wing">
+       </div>
+       <div aria-hidden="true" class="tail left-tail">
+       </div>
+       <div aria-hidden="true" class="tail right-tail">
+       </div>
+       <div class="fuselage">
+        <svg aria-hidden="true" class="glass" viewBox="0 0 160 74">
+         <path d="M5 69Q6 48 20 29L39 49L30 69Z M24 24Q44 3 77 2V32Q57 33 43 45Z M83 2Q116 3 136 24L117 45Q103 33 83 32Z M140 29Q154 48 155 69H130L121 49Z">
+         </path>
+        </svg>
+        <p class="nose-caption">
+         EasyFlight
+        </p>
+        <fieldset class="cabin">
+         <legend class="sr">
+          Выберите одно место
+         </legend>
+         <div aria-hidden="true" class="seat-row letters">
+          <b>
+           A
+          </b>
+          <b>
+           B
+          </b>
+          <span>
+          </span>
+          <b>
+           C
+          </b>
+          <b>
+           D
+          </b>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="1A">
+           <input id="seat-1A" name="seat" required="" type="radio" value="1A"/>
+           <span class="seat-shape">
+            1A
+           </span>
+           <span class="sr">
+            Место 1A
+           </span>
+          </label>
+          <label class="seat" title="1B">
+           <input id="seat-1B" name="seat" required="" type="radio" value="1B"/>
+           <span class="seat-shape">
+            1B
+           </span>
+           <span class="sr">
+            Место 1B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           1
+          </span>
+          <label class="seat" title="1C">
+           <input id="seat-1C" name="seat" required="" type="radio" value="1C"/>
+           <span class="seat-shape">
+            1C
+           </span>
+           <span class="sr">
+            Место 1C
+           </span>
+          </label>
+          <label class="seat window-seat" title="1D">
+           <input id="seat-1D" name="seat" required="" type="radio" value="1D"/>
+           <span class="seat-shape">
+            1D
+           </span>
+           <span class="sr">
+            Место 1D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="2A">
+           <input id="seat-2A" name="seat" required="" type="radio" value="2A"/>
+           <span class="seat-shape">
+            2A
+           </span>
+           <span class="sr">
+            Место 2A
+           </span>
+          </label>
+          <label class="seat" title="2B">
+           <input disabled="" id="seat-2B" name="seat" required="" type="radio" value="2B"/>
+           <span class="seat-shape">
+            2B
+           </span>
+           <span class="sr">
+            Место 2B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           2
+          </span>
+          <label class="seat" title="2C">
+           <input id="seat-2C" name="seat" required="" type="radio" value="2C"/>
+           <span class="seat-shape">
+            2C
+           </span>
+           <span class="sr">
+            Место 2C
+           </span>
+          </label>
+          <label class="seat window-seat" title="2D">
+           <input id="seat-2D" name="seat" required="" type="radio" value="2D"/>
+           <span class="seat-shape">
+            2D
+           </span>
+           <span class="sr">
+            Место 2D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="3A">
+           <input id="seat-3A" name="seat" required="" type="radio" value="3A"/>
+           <span class="seat-shape">
+            3A
+           </span>
+           <span class="sr">
+            Место 3A
+           </span>
+          </label>
+          <label class="seat" title="3B">
+           <input id="seat-3B" name="seat" required="" type="radio" value="3B"/>
+           <span class="seat-shape">
+            3B
+           </span>
+           <span class="sr">
+            Место 3B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           3
+          </span>
+          <label class="seat" title="3C">
+           <input id="seat-3C" name="seat" required="" type="radio" value="3C"/>
+           <span class="seat-shape">
+            3C
+           </span>
+           <span class="sr">
+            Место 3C
+           </span>
+          </label>
+          <label class="seat window-seat" title="3D">
+           <input disabled="" id="seat-3D" name="seat" required="" type="radio" value="3D"/>
+           <span class="seat-shape">
+            3D
+           </span>
+           <span class="sr">
+            Место 3D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="4A">
+           <input id="seat-4A" name="seat" required="" type="radio" value="4A"/>
+           <span class="seat-shape">
+            4A
+           </span>
+           <span class="sr">
+            Место 4A
+           </span>
+          </label>
+          <label class="seat" title="4B">
+           <input id="seat-4B" name="seat" required="" type="radio" value="4B"/>
+           <span class="seat-shape">
+            4B
+           </span>
+           <span class="sr">
+            Место 4B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           4
+          </span>
+          <label class="seat" title="4C">
+           <input id="seat-4C" name="seat" required="" type="radio" value="4C"/>
+           <span class="seat-shape">
+            4C
+           </span>
+           <span class="sr">
+            Место 4C
+           </span>
+          </label>
+          <label class="seat window-seat" title="4D">
+           <input id="seat-4D" name="seat" required="" type="radio" value="4D"/>
+           <span class="seat-shape">
+            4D
+           </span>
+           <span class="sr">
+            Место 4D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="5A">
+           <input id="seat-5A" name="seat" required="" type="radio" value="5A"/>
+           <span class="seat-shape">
+            5A
+           </span>
+           <span class="sr">
+            Место 5A
+           </span>
+          </label>
+          <label class="seat" title="5B">
+           <input id="seat-5B" name="seat" required="" type="radio" value="5B"/>
+           <span class="seat-shape">
+            5B
+           </span>
+           <span class="sr">
+            Место 5B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           5
+          </span>
+          <label class="seat" title="5C">
+           <input disabled="" id="seat-5C" name="seat" required="" type="radio" value="5C"/>
+           <span class="seat-shape">
+            5C
+           </span>
+           <span class="sr">
+            Место 5C
+           </span>
+          </label>
+          <label class="seat window-seat" title="5D">
+           <input id="seat-5D" name="seat" required="" type="radio" value="5D"/>
+           <span class="seat-shape">
+            5D
+           </span>
+           <span class="sr">
+            Место 5D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="6A">
+           <input id="seat-6A" name="seat" required="" type="radio" value="6A"/>
+           <span class="seat-shape">
+            6A
+           </span>
+           <span class="sr">
+            Место 6A
+           </span>
+          </label>
+          <label class="seat" title="6B">
+           <input id="seat-6B" name="seat" required="" type="radio" value="6B"/>
+           <span class="seat-shape">
+            6B
+           </span>
+           <span class="sr">
+            Место 6B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           6
+          </span>
+          <label class="seat" title="6C">
+           <input id="seat-6C" name="seat" required="" type="radio" value="6C"/>
+           <span class="seat-shape">
+            6C
+           </span>
+           <span class="sr">
+            Место 6C
+           </span>
+          </label>
+          <label class="seat window-seat" title="6D">
+           <input id="seat-6D" name="seat" required="" type="radio" value="6D"/>
+           <span class="seat-shape">
+            6D
+           </span>
+           <span class="sr">
+            Место 6D
+           </span>
+          </label>
+         </div>
+         <div class="exit-strip">
+          <span>
+           ← ВЫХОД
+          </span>
+          <span>
+           ВЫХОД →
+          </span>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat exit-seat" title="7A">
+           <input disabled="" id="seat-7A" name="seat" required="" type="radio" value="7A"/>
+           <span class="seat-shape">
+            7A
+           </span>
+           <span class="sr">
+            Место 7A
+           </span>
+          </label>
+          <label class="seat exit-seat" title="7B">
+           <input id="seat-7B" name="seat" required="" type="radio" value="7B"/>
+           <span class="seat-shape">
+            7B
+           </span>
+           <span class="sr">
+            Место 7B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           7
+          </span>
+          <label class="seat exit-seat" title="7C">
+           <input id="seat-7C" name="seat" required="" type="radio" value="7C"/>
+           <span class="seat-shape">
+            7C
+           </span>
+           <span class="sr">
+            Место 7C
+           </span>
+          </label>
+          <label class="seat window-seat exit-seat" title="7D">
+           <input id="seat-7D" name="seat" required="" type="radio" value="7D"/>
+           <span class="seat-shape">
+            7D
+           </span>
+           <span class="sr">
+            Место 7D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="8A">
+           <input id="seat-8A" name="seat" required="" type="radio" value="8A"/>
+           <span class="seat-shape">
+            8A
+           </span>
+           <span class="sr">
+            Место 8A
+           </span>
+          </label>
+          <label class="seat" title="8B">
+           <input id="seat-8B" name="seat" required="" type="radio" value="8B"/>
+           <span class="seat-shape">
+            8B
+           </span>
+           <span class="sr">
+            Место 8B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           8
+          </span>
+          <label class="seat" title="8C">
+           <input id="seat-8C" name="seat" required="" type="radio" value="8C"/>
+           <span class="seat-shape">
+            8C
+           </span>
+           <span class="sr">
+            Место 8C
+           </span>
+          </label>
+          <label class="seat window-seat" title="8D">
+           <input id="seat-8D" name="seat" required="" type="radio" value="8D"/>
+           <span class="seat-shape">
+            8D
+           </span>
+           <span class="sr">
+            Место 8D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="9A">
+           <input id="seat-9A" name="seat" required="" type="radio" value="9A"/>
+           <span class="seat-shape">
+            9A
+           </span>
+           <span class="sr">
+            Место 9A
+           </span>
+          </label>
+          <label class="seat" title="9B">
+           <input disabled="" id="seat-9B" name="seat" required="" type="radio" value="9B"/>
+           <span class="seat-shape">
+            9B
+           </span>
+           <span class="sr">
+            Место 9B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           9
+          </span>
+          <label class="seat" title="9C">
+           <input id="seat-9C" name="seat" required="" type="radio" value="9C"/>
+           <span class="seat-shape">
+            9C
+           </span>
+           <span class="sr">
+            Место 9C
+           </span>
+          </label>
+          <label class="seat window-seat" title="9D">
+           <input id="seat-9D" name="seat" required="" type="radio" value="9D"/>
+           <span class="seat-shape">
+            9D
+           </span>
+           <span class="sr">
+            Место 9D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="10A">
+           <input id="seat-10A" name="seat" required="" type="radio" value="10A"/>
+           <span class="seat-shape">
+            10A
+           </span>
+           <span class="sr">
+            Место 10A
+           </span>
+          </label>
+          <label class="seat" title="10B">
+           <input id="seat-10B" name="seat" required="" type="radio" value="10B"/>
+           <span class="seat-shape">
+            10B
+           </span>
+           <span class="sr">
+            Место 10B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           10
+          </span>
+          <label class="seat" title="10C">
+           <input id="seat-10C" name="seat" required="" type="radio" value="10C"/>
+           <span class="seat-shape">
+            10C
+           </span>
+           <span class="sr">
+            Место 10C
+           </span>
+          </label>
+          <label class="seat window-seat" title="10D">
+           <input disabled="" id="seat-10D" name="seat" required="" type="radio" value="10D"/>
+           <span class="seat-shape">
+            10D
+           </span>
+           <span class="sr">
+            Место 10D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="11A">
+           <input id="seat-11A" name="seat" required="" type="radio" value="11A"/>
+           <span class="seat-shape">
+            11A
+           </span>
+           <span class="sr">
+            Место 11A
+           </span>
+          </label>
+          <label class="seat" title="11B">
+           <input id="seat-11B" name="seat" required="" type="radio" value="11B"/>
+           <span class="seat-shape">
+            11B
+           </span>
+           <span class="sr">
+            Место 11B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           11
+          </span>
+          <label class="seat" title="11C">
+           <input id="seat-11C" name="seat" required="" type="radio" value="11C"/>
+           <span class="seat-shape">
+            11C
+           </span>
+           <span class="sr">
+            Место 11C
+           </span>
+          </label>
+          <label class="seat window-seat" title="11D">
+           <input id="seat-11D" name="seat" required="" type="radio" value="11D"/>
+           <span class="seat-shape">
+            11D
+           </span>
+           <span class="sr">
+            Место 11D
+           </span>
+          </label>
+         </div>
+         <div class="seat-row">
+          <label class="seat window-seat" title="12A">
+           <input id="seat-12A" name="seat" required="" type="radio" value="12A"/>
+           <span class="seat-shape">
+            12A
+           </span>
+           <span class="sr">
+            Место 12A
+           </span>
+          </label>
+          <label class="seat" title="12B">
+           <input id="seat-12B" name="seat" required="" type="radio" value="12B"/>
+           <span class="seat-shape">
+            12B
+           </span>
+           <span class="sr">
+            Место 12B
+           </span>
+          </label>
+          <span aria-hidden="true" class="row-number">
+           12
+          </span>
+          <label class="seat" title="12C">
+           <input id="seat-12C" name="seat" required="" type="radio" value="12C"/>
+           <span class="seat-shape">
+            12C
+           </span>
+           <span class="sr">
+            Место 12C
+           </span>
+          </label>
+          <label class="seat window-seat" title="12D">
+           <input id="seat-12D" name="seat" required="" type="radio" value="12D"/>
+           <span class="seat-shape">
+            12D
+           </span>
+           <span class="sr">
+            Место 12D
+           </span>
+          </label>
+         </div>
+        </fieldset>
+        <div aria-hidden="true" class="rear-cabin">
+         WC
+         <span>
+          ✦
+         </span>
+         WC
+        </div>
+       </div>
+      </div>
+     </section>
+     <aside class="seat-summary">
+      <p class="eyebrow">
+       Ваш посадочный талон
+      </p>
+      <h2>
+       Выбирайте комфорт
+      </h2>
+      <div class="route-mini">
+       SVO
+       <span>
+        ✈
+       </span>
+       AER
+      </div>
+      <p class="demo-route">
+       Москва → Сочи · EF 101
+      </p>
+      <div class="selected-box">
+       <small>
+        Выбранное место
+       </small>
+       <strong class="no-selection">
+        —
+       </strong>
+       <strong class="selected-seat selection-1A">
+        1A
+       </strong>
+       <strong class="selected-seat selection-1B">
+        1B
+       </strong>
+       <strong class="selected-seat selection-1C">
+        1C
+       </strong>
+       <strong class="selected-seat selection-1D">
+        1D
+       </strong>
+       <strong class="selected-seat selection-2A">
+        2A
+       </strong>
+       <strong class="selected-seat selection-2C">
+        2C
+       </strong>
+       <strong class="selected-seat selection-2D">
+        2D
+       </strong>
+       <strong class="selected-seat selection-3A">
+        3A
+       </strong>
+       <strong class="selected-seat selection-3B">
+        3B
+       </strong>
+       <strong class="selected-seat selection-3C">
+        3C
+       </strong>
+       <strong class="selected-seat selection-4A">
+        4A
+       </strong>
+       <strong class="selected-seat selection-4B">
+        4B
+       </strong>
+       <strong class="selected-seat selection-4C">
+        4C
+       </strong>
+       <strong class="selected-seat selection-4D">
+        4D
+       </strong>
+       <strong class="selected-seat selection-5A">
+        5A
+       </strong>
+       <strong class="selected-seat selection-5B">
+        5B
+       </strong>
+       <strong class="selected-seat selection-5D">
+        5D
+       </strong>
+       <strong class="selected-seat selection-6A">
+        6A
+       </strong>
+       <strong class="selected-seat selection-6B">
+        6B
+       </strong>
+       <strong class="selected-seat selection-6C">
+        6C
+       </strong>
+       <strong class="selected-seat selection-6D">
+        6D
+       </strong>
+       <strong class="selected-seat selection-7B">
+        7B
+       </strong>
+       <strong class="selected-seat selection-7C">
+        7C
+       </strong>
+       <strong class="selected-seat selection-7D">
+        7D
+       </strong>
+       <strong class="selected-seat selection-8A">
+        8A
+       </strong>
+       <strong class="selected-seat selection-8B">
+        8B
+       </strong>
+       <strong class="selected-seat selection-8C">
+        8C
+       </strong>
+       <strong class="selected-seat selection-8D">
+        8D
+       </strong>
+       <strong class="selected-seat selection-9A">
+        9A
+       </strong>
+       <strong class="selected-seat selection-9C">
+        9C
+       </strong>
+       <strong class="selected-seat selection-9D">
+        9D
+       </strong>
+       <strong class="selected-seat selection-10A">
+        10A
+       </strong>
+       <strong class="selected-seat selection-10B">
+        10B
+       </strong>
+       <strong class="selected-seat selection-10C">
+        10C
+       </strong>
+       <strong class="selected-seat selection-11A">
+        11A
+       </strong>
+       <strong class="selected-seat selection-11B">
+        11B
+       </strong>
+       <strong class="selected-seat selection-11C">
+        11C
+       </strong>
+       <strong class="selected-seat selection-11D">
+        11D
+       </strong>
+       <strong class="selected-seat selection-12A">
+        12A
+       </strong>
+       <strong class="selected-seat selection-12B">
+        12B
+       </strong>
+       <strong class="selected-seat selection-12C">
+        12C
+       </strong>
+       <strong class="selected-seat selection-12D">
+        12D
+       </strong>
+      </div>
+      <div class="window-warning warning" role="status">
+       <b>
+        Место у окна
+       </b>
+       <p>
+        Возможна доплата за место у окна. Стоимость уточняется при оформлении у перевозчика.
+       </p>
+      </div>
+      <div class="exit-warning warning" role="status">
+       <b>
+        Аварийный выход
+       </b>
+       <p>
+        Для мест у аварийного выхода могут действовать ограничения. Возможность размещения необходимо уточнить у перевозчика.
+       </p>
+      </div>
+      <p class="selection-help">
+       Выберите свободное кресло — его номер появится здесь.
+      </p>
+      <button class="primary seat-confirm" type="submit">
+       Подтвердить место →
+      </button>
+      <button class="reset-seats" type="reset">
+       Снять выбор
+      </button>
+     </aside>
+    </form>
+   </div>
+  </main>
+  <!-- В подвале находятся контакты и дополнительные ссылки -->
+  <footer>
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <a href="tel:88001112233">
+    8 (800) 111-22-33
+   </a>
+   <div aria-label="Социальные сети" class="socials">
+    <button aria-label="ВКонтакте" popovertarget="social-vk" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M2 5h4c.3 6 3 9 5 10V5h4v6c2-1 4-4 5-6h4c-1 4-4 7-5 8 2 1 5 4 6 7h-5c-1-3-3-5-5-5v5h-1C6 20 2 14 2 5Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Telegram" popovertarget="social-telegram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="m2 11 20-8c1-.4 2 .2 1.5 2l-3 16c-.2 1-1 1.4-2 .7l-5-4-3 3 .5-5L20 6 9 13l-5-1c-2-.4-2-1 0-2Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="YouTube" popovertarget="social-youtube" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M23 7c-.3-2-1-3-3-3H5C3 4 2 5 2 7v10c0 2 1 3 3 3h15c2 0 3-1 3-3Z">
+      </path>
+      <path d="m10 8 7 4-7 4Z" fill="#6493e6">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Instagram" popovertarget="social-instagram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <rect fill="none" height="18" rx="5" stroke="currentColor" stroke-width="2" width="18" x="3" y="3">
+      </rect>
+      <circle cx="12" cy="12" fill="none" r="4" stroke="currentColor" stroke-width="2">
+      </circle>
+      <circle cx="18" cy="6" r="1.3">
+      </circle>
+     </svg>
+    </button>
+   </div>
+   <nav aria-label="Дополнительное меню">
+    <a href="index.html#trust">
+     О компании
+    </a>
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="booking_management.html">
+     Мои рейсы
+    </a>
+    <a href="profile.html">
+     Профиль
+    </a>
+   </nav>
+  </footer>
+  <section class="dialog" id="social-vk" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-vk" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    ВКонтакте
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в ВКонтакте.
+   </p>
+  </section>
+  <section class="dialog" id="social-telegram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-telegram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Telegram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Telegram.
+   </p>
+  </section>
+  <section class="dialog" id="social-youtube" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-youtube" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    YouTube
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в YouTube.
+   </p>
+  </section>
+  <section class="dialog" id="social-instagram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-instagram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Instagram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Instagram.
+   </p>
+  </section>
+ </body>
+</html>

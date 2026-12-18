@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Оформление билета — EasyFlight
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- Шапка и меню помогают перейти на другие страницы -->
+  <header class="bar">
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <nav aria-label="Основное меню">
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="index.html#search">
+     Поиск
+    </a>
+    <a href="booking_management.html">
+     Регистрация на рейс
+    </a>
+    <a href="login.html">
+     Личный кабинет
+    </a>
+   </nav>
+  </header>
+  <main>
+   <div class="wrap">
+    <h1>
+     Оформление билета
+    </h1>
+    <div class="checkout">
+     <form action="booking_management.html" class="book">
+      <!-- У первого пассажира поля обязательны, у дополнительных формы раскрываются по нажатию -->
+      <fieldset>
+       <legend>
+        Пассажир 1
+       </legend>
+       <label>
+        Фамилия
+        <input required="" type="text"/>
+       </label>
+       <label>
+        Имя
+        <input required="" type="text"/>
+       </label>
+       <label>
+        Отчество, если есть
+        <input type="text"/>
+       </label>
+       <label>
+        Дата рождения
+        <input required="" type="date"/>
+       </label>
+       <label>
+        Пол
+        <select required="">
+         <option value="">
+          Выберите
+         </option>
+         <option>
+          Женский
+         </option>
+         <option>
+          Мужской
+         </option>
+        </select>
+       </label>
+       <label>
+        Документ
+        <select>
+         <option>
+          Паспорт РФ
+         </option>
+         <option>
+          Заграничный паспорт
+         </option>
+        </select>
+       </label>
+       <label>
+        Серия и номер
+        <input required="" type="text"/>
+       </label>
+      </fieldset>
+      <div class="extra">
+       <input class="sr" id="p2" type="checkbox"/>
+       <label for="p2">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 2
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 2
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <div class="extra">
+       <input class="sr" id="p3" type="checkbox"/>
+       <label for="p3">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 3
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 3
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <div class="extra">
+       <input class="sr" id="p4" type="checkbox"/>
+       <label for="p4">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 4
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 4
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <div class="extra">
+       <input class="sr" id="p5" type="checkbox"/>
+       <label for="p5">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 5
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 5
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <div class="extra">
+       <input class="sr" id="p6" type="checkbox"/>
+       <label for="p6">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 6
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 6
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <div class="extra">
+       <input class="sr" id="p7" type="checkbox"/>
+       <label for="p7">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 7
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 7
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <div class="extra">
+       <input class="sr" id="p8" type="checkbox"/>
+       <label for="p8">
+        <span>
+         ＋ Добавить пассажира
+        </span>
+        <b>
+         × Убрать пассажира 8
+        </b>
+       </label>
+       <fieldset>
+        <legend>
+         Пассажир 8
+        </legend>
+        <label>
+         Фамилия
+         <input type="text"/>
+        </label>
+        <label>
+         Имя
+         <input type="text"/>
+        </label>
+        <label>
+         Отчество, если есть
+         <input type="text"/>
+        </label>
+        <label>
+         Дата рождения
+         <input type="date"/>
+        </label>
+        <label>
+         Пол
+         <select>
+          <option value="">
+           Выберите
+          </option>
+          <option>
+           Женский
+          </option>
+          <option>
+           Мужской
+          </option>
+         </select>
+        </label>
+        <label>
+         Документ
+         <select>
+          <option>
+           Паспорт РФ
+          </option>
+          <option>
+           Заграничный паспорт
+          </option>
+         </select>
+        </label>
+        <label>
+         Серия и номер
+         <input type="text"/>
+        </label>
+       </fieldset>
+      </div>
+      <section class="box">
+       <h2>
+        Контакты
+       </h2>
+       <label>
+        Электронная почта
+        <input required="" type="email"/>
+       </label>
+       <label>
+        Телефон
+        <input required="" type="tel"/>
+       </label>
+      </section>
+      <section class="box">
+       <h2>
+        Багаж
+       </h2>
+       <div class="bags">
+        <label>
+         <input checked="" name="bag" type="radio" value="0"/>
+         <span>
+          <svg fill="none" height="45" stroke="currentColor" stroke-width="2.5" viewBox="0 0 40 45" width="40">
+           <rect height="27" rx="6" width="30" x="5" y="12">
+           </rect>
+           <path d="M14 12V5H26V12M13 18V33M27 18V33M11 39V43M29 39V43">
+           </path>
+          </svg>
+          <strong>
+           Ручная кладь
+          </strong>
+          5 кг · включено
+         </span>
+        </label>
+        <label>
+         <input id="case" name="bag" type="radio" value="1"/>
+         <span>
+          <svg fill="none" height="45" stroke="currentColor" stroke-width="2.5" viewBox="0 0 40 45" width="40">
+           <rect height="27" rx="6" width="30" x="5" y="12">
+           </rect>
+           <path d="M14 12V5H26V12M13 18V33M27 18V33M11 39V43M29 39V43">
+           </path>
+          </svg>
+          <strong>
+           С чемоданом
+          </strong>
+          20 кг · +1 500 ₽
+         </span>
+        </label>
+       </div>
+      </section>
+      <label>
+       <input required="" type="checkbox"/>
+       Подтверждаю правильность данных
+      </label>
+      <h2>
+       Итого
+       <span class="total">
+       </span>
+      </h2>
+      <button class="primary">
+       Оформить бронирование →
+      </button>
+     </form>
+     <aside class="box itinerary">
+      <img alt="" src="images/airplane.png"/>
+      <h2>
+       Ваш маршрут
+      </h2>
+      <article class="ticket">
+       <div>
+        <small>
+         EasyFlight　/　EF 101　·　Bombardier CRJ200
+        </small>
+        <h3>
+         Москва → Сочи
+        </h3>
+        <p>
+         20 мая 2027　·　3 ч 35 мин
+        </p>
+        <div class="times">
+         <span>
+          07:10
+          <small>
+           Шереметьево
+          </small>
+         </span>
+         <span>
+          ✈
+         </span>
+         <span>
+          10:45
+          <small>
+           Сочи
+          </small>
+         </span>
+        </div>
+        <p>
+         Вероятность вылета 100% · занято 36 из 48 мест
+        </p>
+        <progress max="100" value="100">
+         100%
+        </progress>
+       </div>
+       <div class="stub">
+        <strong>
+         8 500 ₽
+        </strong>
+        <i>
+        </i>
+       </div>
+      </article>
+      <article class="ticket">
+       <div>
+        <small>
+         EasyFlight　/　EF 102　·　Bombardier CRJ200
+        </small>
+        <h3>
+         Сочи → Москва
+        </h3>
+        <p>
+         27 мая 2027　·　3 ч 40 мин
+        </p>
+        <div class="times">
+         <span>
+          13:30
+          <small>
+           Сочи
+          </small>
+         </span>
+         <span>
+          ✈
+         </span>
+         <span>
+          17:10
+          <small>
+           Шереметьево
+          </small>
+         </span>
+        </div>
+        <p>
+         Вероятность вылета 50% · занято 12 из 48 мест
+        </p>
+        <progress max="100" value="50">
+         50%
+        </progress>
+       </div>
+       <div class="stub">
+        <strong>
+         9 200 ₽
+        </strong>
+        <i>
+        </i>
+       </div>
+      </article>
+     </aside>
+    </div>
+   </div>
+  </main>
+  <!-- В подвале находятся контакты и дополнительные ссылки -->
+  <footer>
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <a href="tel:88001112233">
+    8 (800) 111-22-33
+   </a>
+   <div aria-label="Социальные сети" class="socials">
+    <button aria-label="ВКонтакте" popovertarget="social-vk" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M2 5h4c.3 6 3 9 5 10V5h4v6c2-1 4-4 5-6h4c-1 4-4 7-5 8 2 1 5 4 6 7h-5c-1-3-3-5-5-5v5h-1C6 20 2 14 2 5Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Telegram" popovertarget="social-telegram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="m2 11 20-8c1-.4 2 .2 1.5 2l-3 16c-.2 1-1 1.4-2 .7l-5-4-3 3 .5-5L20 6 9 13l-5-1c-2-.4-2-1 0-2Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="YouTube" popovertarget="social-youtube" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M23 7c-.3-2-1-3-3-3H5C3 4 2 5 2 7v10c0 2 1 3 3 3h15c2 0 3-1 3-3Z">
+      </path>
+      <path d="m10 8 7 4-7 4Z" fill="#6493e6">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Instagram" popovertarget="social-instagram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <rect fill="none" height="18" rx="5" stroke="currentColor" stroke-width="2" width="18" x="3" y="3">
+      </rect>
+      <circle cx="12" cy="12" fill="none" r="4" stroke="currentColor" stroke-width="2">
+      </circle>
+      <circle cx="18" cy="6" r="1.3">
+      </circle>
+     </svg>
+    </button>
+   </div>
+   <nav aria-label="Дополнительное меню">
+    <a href="index.html#trust">
+     О компании
+    </a>
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="booking_management.html">
+     Мои рейсы
+    </a>
+    <a href="profile.html">
+     Профиль
+    </a>
+   </nav>
+  </footer>
+  <section class="dialog" id="social-vk" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-vk" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    ВКонтакте
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в ВКонтакте.
+   </p>
+  </section>
+  <section class="dialog" id="social-telegram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-telegram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Telegram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Telegram.
+   </p>
+  </section>
+  <section class="dialog" id="social-youtube" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-youtube" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    YouTube
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в YouTube.
+   </p>
+  </section>
+  <section class="dialog" id="social-instagram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-instagram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Instagram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Instagram.
+   </p>
+  </section>
+ </body>
+</html>

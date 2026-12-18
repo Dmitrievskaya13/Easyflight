@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Регистрация — EasyFlight
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <!-- Шапка и меню помогают перейти на другие страницы -->
+  <header class="bar">
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <nav aria-label="Основное меню">
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="index.html#search">
+     Поиск
+    </a>
+    <a href="booking_management.html">
+     Регистрация на рейс
+    </a>
+    <a href="login.html">
+     Личный кабинет
+    </a>
+   </nav>
+  </header>
+  <main>
+   <div class="wrap">
+    <h1>
+     Регистрация
+    </h1>
+    <div class="auth">
+     <form action="profile.html" autocomplete="off" class="box">
+      <!-- required просит браузер проверить заполнение поля -->
+      <label>
+       Имя
+       <input required="" type="text"/>
+      </label>
+      <label>
+       Фамилия
+       <input required="" type="text"/>
+      </label>
+      <label>
+       Тип документа
+       <select>
+        <option>
+         Паспорт РФ
+        </option>
+        <option>
+         Заграничный паспорт
+        </option>
+       </select>
+      </label>
+      <label>
+       Серия и номер документа
+       <input minlength="5" required="" type="text"/>
+      </label>
+      <label>
+       Телефон
+       <input minlength="7" required="" type="tel"/>
+      </label>
+      <label>
+       Пароль
+       <input minlength="6" required="" type="password"/>
+      </label>
+      <label>
+       Повторите пароль
+       <input minlength="6" required="" type="password"/>
+      </label>
+      <button class="primary">
+       Зарегистрироваться
+      </button>
+      <a href="login.html">
+       Уже есть аккаунт
+      </a>
+     </form>
+    </div>
+   </div>
+  </main>
+  <!-- В подвале находятся контакты и дополнительные ссылки -->
+  <footer>
+   <a href="index.html">
+    <img alt="EasyFlight" src="images/logo.png" width="154"/>
+   </a>
+   <a href="tel:88001112233">
+    8 (800) 111-22-33
+   </a>
+   <div aria-label="Социальные сети" class="socials">
+    <button aria-label="ВКонтакте" popovertarget="social-vk" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M2 5h4c.3 6 3 9 5 10V5h4v6c2-1 4-4 5-6h4c-1 4-4 7-5 8 2 1 5 4 6 7h-5c-1-3-3-5-5-5v5h-1C6 20 2 14 2 5Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Telegram" popovertarget="social-telegram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="m2 11 20-8c1-.4 2 .2 1.5 2l-3 16c-.2 1-1 1.4-2 .7l-5-4-3 3 .5-5L20 6 9 13l-5-1c-2-.4-2-1 0-2Z">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="YouTube" popovertarget="social-youtube" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <path d="M23 7c-.3-2-1-3-3-3H5C3 4 2 5 2 7v10c0 2 1 3 3 3h15c2 0 3-1 3-3Z">
+      </path>
+      <path d="m10 8 7 4-7 4Z" fill="#6493e6">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Instagram" popovertarget="social-instagram" type="button">
+     <svg aria-hidden="true" viewBox="0 0 26 24">
+      <rect fill="none" height="18" rx="5" stroke="currentColor" stroke-width="2" width="18" x="3" y="3">
+      </rect>
+      <circle cx="12" cy="12" fill="none" r="4" stroke="currentColor" stroke-width="2">
+      </circle>
+      <circle cx="18" cy="6" r="1.3">
+      </circle>
+     </svg>
+    </button>
+   </div>
+   <nav aria-label="Дополнительное меню">
+    <a href="index.html#trust">
+     О компании
+    </a>
+    <a href="index.html#offers">
+     Акции
+    </a>
+    <a href="booking_management.html">
+     Мои рейсы
+    </a>
+    <a href="profile.html">
+     Профиль
+    </a>
+   </nav>
+  </footer>
+  <section class="dialog" id="social-vk" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-vk" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    ВКонтакте
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в ВКонтакте.
+   </p>
+  </section>
+  <section class="dialog" id="social-telegram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-telegram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Telegram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Telegram.
+   </p>
+  </section>
+  <section class="dialog" id="social-youtube" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-youtube" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    YouTube
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в YouTube.
+   </p>
+  </section>
+  <section class="dialog" id="social-instagram" popover="">
+   <button aria-label="Закрыть" class="close" popovertarget="social-instagram" popovertargetaction="hide" type="button">
+    ×
+   </button>
+   <h2>
+    Instagram
+   </h2>
+   <p>
+    Новости направлений и специальные предложения EasyFlight в Instagram.
+   </p>
+  </section>
+ </body>
+</html>
